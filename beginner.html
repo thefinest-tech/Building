@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BodyForge | Yeni Başlayanlar Rehberi</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">💪 BodyForge</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="beginner.html" class="active">Yeni Başlayanlar</a></li>
+        <li><a href="training.html">Antrenman Prensipleri</a></li>
+        <li><a href="supplements.html">Gıda Takviyeleri</a></li>
+        <li><a href="aas.html">AAS Bilgilendirme</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger">☰</div>
+  </header>
+
+  <!-- Başlık -->
+  <section class="page-header">
+    <h1>Yeni Başlayanlar İçin Rehber</h1>
+    <p>Kas gelişimi sadece ağırlıkla değil; bilgi, sabır ve doğru beslenmeyle olur.</p>
+  </section>
+
+  <!-- Kas gelişim temeli -->
+  <section class="content">
+    <h2>1️⃣ Kas Gelişiminin Temel Kuralları</h2>
+    <ul>
+      <li>🏋️ Haftada 3-4 gün <b>Full Body</b> veya <b>Push-Pull-Legs</b> sistemi uygula.</li>
+      <li>🍳 Her öğünde kaliteli protein kaynağı bulundur.</li>
+      <li>💧 Günde 2.5–3 litre su iç, susuz kas büyümez.</li>
+      <li>🕒 Uykunu düzene sok (7–8 saat derin uyku).</li>
+      <li>🧠 Zihinsel odaklanma ve sabır = sürdürülebilir gelişim.</li>
+    </ul>
+  </section>
+
+  <!-- Beslenme -->
+  <section class="content">
+    <h2>2️⃣ Beslenme Rehberi (Protein – Karbonhidrat – Yağ)</h2>
+    <p>Kas kazanımı için vücudun enerjiye (karbonhidrat), yapı taşına (protein) ve hormon dengesine (yağ) ihtiyacı vardır.</p>
+
+    <table class="nutrition-table">
+      <thead>
+        <tr>
+          <th>Yiyecek</th>
+          <th>Protein (100g)</th>
+          <th>Karbonhidrat (100g)</th>
+          <th>Yağ (100g)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Tavuk Göğsü</td><td>31g</td><td>0g</td><td>3g</td></tr>
+        <tr><td>Yumurta (1 adet)</td><td>6g</td><td>0.5g</td><td>5g</td></tr>
+        <tr><td>Yağsız Kıyma</td><td>26g</td><td>0g</td><td>10g</td></tr>
+        <tr><td>Somon</td><td>22g</td><td>0g</td><td>13g</td></tr>
+        <tr><td>Pirinç (pişmiş)</td><td>2.7g</td><td>28g</td><td>0.3g</td></tr>
+        <tr><td>Makarna (pişmiş)</td><td>5g</td><td>30g</td><td>1g</td></tr>
+        <tr><td>Yulaf</td><td>12g</td><td>66g</td><td>6g</td></tr>
+        <tr><td>Patates</td><td>2g</td><td>20g</td><td>0g</td></tr>
+        <tr><td>Zeytinyağı</td><td>0g</td><td>0g</td><td>100g</td></tr>
+      </tbody>
+    </table>
+
+    <p><b>Öneri:</b> Günlük kilonun 1.8–2g’ı kadar protein al. (Örneğin 70 kg → 140g protein)</p>
+  </section>
+
+  <!-- Öğün Planı -->
+  <section class="content">
+    <h2>3️⃣ Örnek Öğün Planı</h2>
+    <div class="meal-plan">
+      <h4>Kahvaltı</h4>
+      <ul>
+        <li>5 yumurta (3 beyaz + 2 tam)</li>
+        <li>60g yulaf + 200ml süt + 1 muz</li>
+        <li>5g fıstık ezmesi</li>
+      </ul>
+      <h4>Öğle</h4>
+      <ul>
+        <li>150g tavuk göğsü</li>
+        <li>120g pişmiş pirinç</li>
+        <li>Salata + 1 tatlı kaşığı zeytinyağı</li>
+      </ul>
+      <h4>Antrenman Öncesi</h4>
+      <ul>
+        <li>100g patates</li>
+        <li>1 ölçek Whey Protein</li>
+      </ul>
+      <h4>Antrenman Sonrası</h4>
+      <ul>
+        <li>1 ölçek Whey Protein</li>
+        <li>1 muz + 1 tatlı kaşığı bal</li>
+      </ul>
+      <h4>Akşam</h4>
+      <ul>
+        <li>150g yağsız kıyma veya balık</li>
+        <li>100g makarna veya pirinç</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Kalori Hesaplayıcı -->
+  <section class="content">
+    <h2>4️⃣ Günlük Kalorini Hesapla</h2>
+    <div class="calc">
+      <input type="number" id="weight" placeholder="Kilon (kg)" />
+      <input type="number" id="height" placeholder="Boyun (cm)" />
+      <input type="number" id="age" placeholder="Yaşın" />
+      <select id="activity">
+        <option value="1.2">Az aktif</option>
+        <option value="1.375">Hafif aktif</option>
+        <option value="1.55">Orta aktif</option>
+        <option value="1.725">Çok aktif</option>
+      </select>
+      <button id="calcBtn">Hesapla</button>
+      <div id="result"></div>
+    </div>
+  </section>
+
+  <!-- Sık Yapılan Hatalar -->
+  <section class="content mistakes">
+    <h2>5️⃣ En Sık Yapılan Hatalar</h2>
+    <ul>
+      <li>❌ “Ne kadar çok antrenman = o kadar hızlı kas.” → <b>Yanlış.</b> Kas dinlenmede büyür.</li>
+      <li>❌ “Protein tozu sihirdir.” → <b>Hayır.</b> Sadece ek takviyedir.</li>
+      <li>❌ “Her gün karın çalışmalıyım.” → <b>Hayır.</b> Kas dinlenmeli.</li>
+      <li>❌ “Yağsız yemek iyidir.” → <b>Hayır.</b> Yağ, hormon üretimi için şarttır.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 BodyForge | Emre Bakır</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

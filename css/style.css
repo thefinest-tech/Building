@@ -1,0 +1,192 @@
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #0e0e0e;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #111;
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+}
+.logo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 28px;
+  color: #ff3b3b;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ff3b3b;
+}
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1500&q=80") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero-content h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 60px;
+}
+.hero-content .btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 30px;
+  background: #ff3b3b;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.hero-content .btn:hover {
+  background: #ff5555;
+}
+
+/* Content */
+section {
+  padding: 100px 15%;
+  line-height: 1.7;
+}
+section h2 {
+  font-family: "Bebas Neue", sans-serif;
+  color: #ff3b3b;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #999;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #111;
+    width: 200px;
+    padding: 15px;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+  .hamburger {
+    display: block;
+  }
+}
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.nutrition-table th, .nutrition-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+.nutrition-table th {
+  background: #ff3b3b;
+  color: white;
+  font-family: "Bebas Neue", sans-serif;
+}
+.meal-plan h4 {
+  color: #ff3b3b;
+  margin-top: 15px;
+}
+.meal-plan ul {
+  list-style: none;
+  margin-left: 10px;
+  line-height: 1.6;
+}
+.mistakes li {
+  margin-bottom: 10px;
+}
+.calc input, .calc select {
+  display: block;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  width: 220px;
+}
+.calc button {
+  background: #ff3b3b;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.calc button:hover {
+  background: #ff5555;
+}
+.supplement {
+  background: #1a1a1a;
+  border-left: 5px solid #ff3b3b;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+.supplement h3 {
+  color: #ff3b3b;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+.supplement p {
+  margin: 5px 0;
+}
+.warning {
+  background: #250000;
+  padding: 30px;
+  border-radius: 10px;
+  border: 2px solid #ff3b3b;
+  color: #ffbfbf;
+}
+.warning h2 {
+  color: #ff3b3b;
+  text-align: center;
+}
+.warning .strong {
+  color: #fff;
+  font-weight: bold;
+  margin-top: 20px;
+}
